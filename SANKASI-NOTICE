@@ -1,0 +1,15 @@
+Writer for Sankasi OS
+
+Based on WordCraft by the ArtCraft Team, modified by Sankasi.
+
+The WordCraft and ArtCraft names, wordmarks and logos are trademarks of
+the ArtCraft Team. They are not used in this build: the app is shown as
+"Writer" (by Sankasi), and the trademarked brand assets in docs/brand/
+were removed. The package, repository and app id keep the sankasi-
+prefix (sankasi-write).
+
+Licensed under the MIT License or the Apache License, Version 2.0, at
+your option (LICENSE-MIT, LICENSE-APACHE). The backend repository
+storytold/artcraft-services is under an "Other" licence and is not
+copied. Third-party material keeps its own licences; see NOTICE and
+ATTRIBUTION.md.
